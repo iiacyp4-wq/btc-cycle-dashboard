@@ -5615,3 +5615,5 @@ date,hr30,hr60,price,p10,p20,phase,marker,cross,status,source,note
 2026-11-29,993.3835,1009.7367,59675.08,60061.6,63554.9,capitulation,gray,,ok,coinmetrics,
 2026-11-30,987.7774,1010.0443,59584.42,60134.94,62851.07,capitulation,gray,,ok,coinmetrics,
 2026-12-01,985.0508,1011.3647,59596.64,60082.35,62140.62,capitulation,gray,,ok,coinmetrics,
+2026-12-02,988.9293,1014.1793,58913.25,59863.3,61522.26,capitulation,green,,ok,coinmetrics,
+2026-12-03,986.9673,1014.6836,52984.74,59036.45,60766.68,capitulation,gray,,ok,coinmetrics,
